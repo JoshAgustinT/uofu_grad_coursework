@@ -1,4 +1,4 @@
-# University of Utah Coursework
+# University of Utah Graduate Coursework
 **Student:** Joshua Tlatelpa-Agustin
 
 ---
